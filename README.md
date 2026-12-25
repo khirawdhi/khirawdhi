@@ -1,37 +1,34 @@
 # Khirawdhi Ray
 
-Security Architect | Product Security | AI Security Research
+I’m a security architect. I build open-source tools to trace attack paths and test authorization in distributed systems and AI agents.
 
-I design and assess security architectures for cloud-native, distributed, and agentic AI systems.
+I’ve spent over nine years in cybersecurity. The question I keep coming back to is **whose permissions does a service use when it acts for someone else?**
 
-With over nine years of experience in cybersecurity, my work focuses on trust boundaries, identity, authorization, threat modeling, and architectural risk analysis.
+## What I build
 
-## Selected Projects
+### [ArchSec Reviewer](https://github.com/khirawdhi/archsec-reviewer)
 
-- [ArchSec Reviewer](https://github.com/khirawdhi/archsec-reviewer)
-  — Deterministic security architecture analysis and attack-path discovery.
+I built a Python CLI that reads a YAML architecture, follows data flows across trust boundaries and generates a review with evidence and checks for engineers.
 
-- [AgentSec Lab](https://github.com/khirawdhi/agentsec-lab)
-  — Experimental research into agent identity, delegated authorization, MCP security, and containment.
+In the customer support example, the model can request a refund. The design assumes the backend checks permissions. The report traces the path to the refund tool and shows where to verify that assumption.
 
-- [Secure Inference Architecture Blueprint](https://github.com/khirawdhi/Secure-Inference-Architecture-Blueprint)
-  — Secure-by-design reference architectures for AI inference systems.
+[Inspect the YAML](https://github.com/khirawdhi/archsec-reviewer/blob/main/examples/rag-system.yaml) · [Read the report](https://github.com/khirawdhi/archsec-reviewer/blob/main/reports/rag-security-review.md#ap-006) · [Run it locally](https://github.com/khirawdhi/archsec-reviewer#installation)
 
-- [Threat Modeling Playbook](https://github.com/khirawdhi/zero-to-hero-threat-model)
-  — Architecture-driven threat modeling and security control validation.
+### [AgentSec Lab](https://github.com/khirawdhi/agentsec-lab)
 
-- [RAG Data Poisoning Lab](https://github.com/khirawdhi/Lab-rag-poison)
-  — Experimental analysis of retrieval trust boundaries in RAG systems.
+I built two versions of the same document request to test what happens when an agent has more access than its user.
 
-## Research Interests
+| Requested document | Check the agent alone | Check the user, agent and delegation |
+| --- | --- | --- |
+| Team report | Allow | Allow |
+| Restricted finance report | Allow | Deny |
 
-- Identity propagation and delegated authorization
-- Agent security and permission attenuation
-- Distributed systems and trust boundaries
-- Attack-path analysis and blast-radius modeling
-- Security architecture validation
+[Reproduce the experiment](https://github.com/khirawdhi/agentsec-lab/tree/main/labs/lab_001_confused_deputy#reproduce) · [Inspect the tests](https://github.com/khirawdhi/agentsec-lab/blob/main/tests/test_confused_deputy.py) · [Read my write-up](https://raykhira.com/confused-deputy-problem-ai-agents/)
 
-## Connect
+## Other work
 
-[Website](https://raykhira.com) |
-[LinkedIn](https://linkedin.com/in/khirawdhi)
+- [RAG Data Poisoning Lab](https://github.com/khirawdhi/Lab-rag-poison) — Compare how an assistant answers the same question when its sources change.
+- [Secure Inference Architecture Blueprint](https://github.com/khirawdhi/Secure-Inference-Architecture-Blueprint) — Review where to enforce controls from retrieval through tool execution.
+- [Threat Modeling Playbook](https://github.com/khirawdhi/zero-to-hero-threat-model) — Adapt threat models and validation plans for cloud services, AI applications and delivery pipelines.
+
+[Website](https://raykhira.com/) · [Writing](https://raykhira.com/writing/) · [LinkedIn](https://linkedin.com/in/khirawdhi)
