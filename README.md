@@ -1,8 +1,12 @@
 # Khirawdhi Ray
 
-I’m a security architect. I build open-source tools to trace attack paths and test authorization in distributed systems and AI agents.
+I build tools to test security assumptions.
 
-I’ve spent over nine years in cybersecurity. The question I keep coming back to is **whose permissions does a service use when it acts for someone else?**
+With over nine years in cybersecurity, I focus on how authority propagates through distributed systems, where trust boundaries fail, and how architecture can contain those failures.
+
+One question I keep coming back to:
+
+**Whose permissions does a service use when it acts for someone else?**
 
 ## What I build
 
